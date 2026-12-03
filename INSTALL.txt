@@ -1,0 +1,12 @@
+INF City Hall v0.6 UI integration candidate
+
+NOT APPROVED FOR LIVE DEPLOYMENT. The MDT revocation/reissue integration is not yet validated.
+
+Test only on a development server. Do not replace your working City Hall on production.
+
+Dependencies: qbx_core, qbx_idcard, oxmysql, inf_lib, inf_target.
+Place inf_cityhall in resources; ensure dependencies before ensure inf_cityhall.
+Set add_ace group.admin inf.cityhall.admin allow for /admincityhall.
+Configure NPC vec4 coordinates and driving routes in config.lua or /admincityhall.
+Do not run qbx_cityhall concurrently. The original resource-name callbacks are not automatically interchangeable.
+The MDT has not been modified. Police revocation reconciliation must be completed and tested before live use.
